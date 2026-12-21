@@ -97,6 +97,10 @@ Datasets: `sharegpt`, `burstgpt`, `sonnet`, `random`, `random-mm`, `hf`, `custom
 
 `--request-rate inf` measures max throughput; finite values simulate controlled load.
 
+### Candidate checks and workload replay
+
+`/workspace/bench/workload/` has a correctness battery, a deterministic output probe, and a replay of a production-shaped workload from a histogram fingerprint. See its [README](bench/workload/README.md). Point them only at lab replicas, never at routed or production endpoints.
+
 ## Git commits
 
 When committing from inside this container, the `gh` and `git` configs are populated from the local `setup.sh` if you ran one, otherwise set manually. Tag enclave-authored commits:
