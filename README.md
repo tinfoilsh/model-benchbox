@@ -33,6 +33,8 @@ guidellm benchmark --target https://<name>.<org>.containers.tinfoil.dev \
     --data "prompt_tokens=512,output_tokens=128"
 ```
 
+To check a candidate model's correctness or replay a production-shaped workload against a lab replica, see [`bench/workload/`](./bench/workload/README.md).
+
 ## Save results out
 
 The enclave is a ramdisk — anything in `/workspace` is gone on restart. Before redeploying:
