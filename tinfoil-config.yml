@@ -16,7 +16,7 @@ models:
 containers:
   - name: "benchbox"
     # Updated automatically by .github/workflows/tinfoil-build.yml on each release.
-    image: "ghcr.io/tinfoilsh/model-benchbox@sha256:4d29f30e6da5c20bc94b464c0d99e5ea65100e8b718841dd800f878169c10148" # v0.0.20
+    image: "ghcr.io/tinfoilsh/model-benchbox@sha256:1706fd87a9db315a8aab1d8ab540f552ea0e6712e093a9ed888cc41260958dfe" # v0.0.22
     runtime: nvidia
     gpus: all
     ipc: host
